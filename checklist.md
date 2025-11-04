@@ -13,11 +13,12 @@ def check_temperature(temperature: int) -> int:
 
     return temperature
 
+
 morning_temperature = 9
 evening_temperature = 22
 
 print(check_temperature(morning_temperature))  # 10
-print(check_temperature(evening_temperature)) # 22
+print(check_temperature(evening_temperature))  # 22
 ```
 
 Bad example:
@@ -60,7 +61,7 @@ home_chores = {
 
 if "cleaning" in home_chores:
     home_chores["cleaning"] = "done"
-    
+
 if "ironing_shirts" in home_chores:
     home_chores["ironing_shirts"] = "done"
 ```
@@ -71,7 +72,7 @@ Good example:
 
 ```python
 citizens = {
-    "names": ["Dima", "Dania"], 
+    "names": ["Dima", "Dania"],
     "surnames": ["Smith", "Green"]
 }
 
@@ -92,7 +93,7 @@ Bad example:
 
 ```python
 citizens = {
-    "names": ["Dima", "Dania"], 
+    "names": ["Dima", "Dania"],
     "surnames": ["Smith", "Green"]
 }
 
@@ -172,10 +173,10 @@ knightsPreparation = "we are preparing"
 KnightsPreparation = "we are preparing"
 ```
 
-5. Separate your code into different modules and/or packages. 
-It is a good idea when you are working with a big project.
+5. Separate your code into different modules and/or packages.
+   It is a good idea when you are working with a big project.
 
 ## Clean Code
 
-Add comments, prints, and functions to check your solution when you write your code. 
+Add comments, prints, and functions to check your solution when you write your code.
 Don't forget to delete them when you are ready to commit and push your code.
